@@ -76,6 +76,19 @@ header {
     margin: 0;
 }
 
+.launchpad-filter {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 16px;
+}
+
+.launchpad-filter select {
+    width: 100%;
+    padding: 8px;
+    font: inherit;
+}
+
 .launch-item {
     display: block;
     width: 100%;
